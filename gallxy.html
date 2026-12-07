@@ -1,0 +1,492 @@
+<!DOCTYPE HTML>
+<html>
+	<head>
+		<title>game</title>
+		
+		<meta name="description" content="Password hack game user Guess correct Password">
+		<style>
+			body{
+				<!-- background-color:black; -->
+				<!-- color:white; -->
+				margin:0px;
+			}
+			<!-- .nav{ -->
+				<!-- height:50px; -->
+				<!-- border:0px solid red; -->
+				<!-- margin-top:20px; -->
+			<!-- } -->
+			<!-- .logo{ -->
+				<!-- height:45px; -->
+				<!-- width:45px; -->
+				<!-- border:0px solid red; -->
+				<!-- border-radius:100px; -->
+				<!-- margin:5px 0px 0px 50px; -->
+				<!-- outline:2px solid lightgrey; -->
+				<!-- outline-offset:2px; -->
+			<!-- } -->
+			<!-- .img{ -->
+				<!-- height:100%; -->
+				<!-- width:100%; -->
+				<!-- border-radius:100px; -->
+			<!-- } -->
+			<!-- .name{ -->
+				<!-- font-size:20px; -->
+				<!-- font-family:arial, sans-sarif; -->
+				<!-- margin:0px 0px 0px 73%; -->
+				<!-- background-color:black; -->
+				<!-- color:white; -->
+				<!-- border:0px solid red; -->
+			<!-- } -->
+			<!-- .name:hover{ -->
+				<!-- transform:scale(110%); -->
+			<!-- } -->
+			<!-- .nam{ -->
+				<!-- font-size:20px; -->
+				<!-- font-family:arial, sans-sarif; -->
+				<!-- margin-left:3%; -->
+				<!-- background-color:black; -->
+				<!-- color:white; -->
+				<!-- border:0px solid red; -->
+			<!-- } -->
+			<!-- .nam:hover{ -->
+				<!-- transform:scale(110%); -->
+			<!-- } -->
+			
+			<!-- .box{ -->
+				<!-- height:400px; -->
+				<!-- width:480px; -->
+				<!-- border:3px solid #0B132B; -->
+				<!-- box-shadow: -2px -3px 5px #494848, inset -2px -3px 5px #494848 ; -->
+				<!-- margin:100px auto 0px; -->
+				<!-- border-radius:20px; -->
+				
+			<!-- } -->
+			<!-- .h3{ -->
+				<!-- text-align:center; -->
+				<!-- color:#1A4C59; -->
+				<!-- font-family:arial, sans-sarif; -->
+				<!-- margin-top:30px; -->
+				<!-- font-size:30px; -->
+			<!-- } -->
+			<!-- .label{ -->
+				<!-- font-family:arial, sans-sarif; -->
+				<!-- font-size:20px; -->
+				<!-- margin:0px 0px 0px 60px; -->
+				<!-- color:#194350; -->
+			<!-- } -->
+			<!-- .b1{ -->
+				<!-- height:40px; -->
+				<!-- width:100px; -->
+				<!-- border:0px solid grey; -->
+				<!-- border-radius:10px; -->
+				<!-- background-color:#0B132B; -->
+				<!-- margin:0px 0px 0px 130px; -->
+				<!-- color:#194350; -->
+				<!-- text-align:center; -->
+				<!-- font-family:arial, sans-sarif; -->
+				<!-- font-size:16px; -->
+				<!-- transition:timing-function:linear; -->
+				
+			<!-- } -->
+			<!-- .b1:hover{ -->
+				<!-- transform:scale(103%); -->
+			<!-- } -->
+			<!-- .input{ -->
+				<!-- height:29px; -->
+				<!-- width:75%; -->
+				<!-- border:0px solid lightgrey; -->
+				<!-- margin:50px 0px 0px 55px; -->
+				<!-- background-color:#272727; -->
+				<!-- border-radius:10px; -->
+				<!-- color:white; -->
+				<!-- padding:10px; -->
+				<!-- padding-left:20px; -->
+				<!-- outline:0px solid gray; -->
+				<!-- font-size:16px;	 -->
+			<!-- } -->
+			<!-- .b2{ -->
+				<!-- height:45px; -->
+				<!-- width:80%; -->
+				<!-- margin:30px 0px 0px 50px; -->
+				<!-- border:0px solid white; -->
+				<!-- background-color:#43637E; -->
+				<!-- border-radius:25px; -->
+				<!-- font-family:arial, sans-sarif; -->
+				<!-- font-size:20px; -->
+				<!-- color:white; -->
+				
+			<!-- } -->
+			<!-- .b2:hover{ -->
+				<!-- transform:scale(103%); -->
+			<!-- } -->
+			<!-- .note{ -->
+				<!-- margin:32px 0px 0px 0px; -->
+				<!-- text-align:center; -->
+				<!-- font-size:18px; -->
+				<!-- color:grey; -->
+				<!-- font-family:arial, sans-sarif;	 -->
+			<!-- } -->
+			
+			<!-- .po{ -->
+				<!-- height:410px; -->
+				<!-- width:590px; -->
+				<!-- border:0px solid red; -->
+				<!-- background-color:grey; -->
+				<!-- border-radius:15px; -->
+				
+			<!-- } -->
+			<!-- .g1{ -->
+		  <!-- align:center; -->
+		  <!-- color:white; -->
+		  <!-- margin-left:200px; -->
+		  <!-- margin-top:20px; -->
+		  <!-- font-size:25px; -->
+		<!-- } -->
+		
+		<!-- .g2{ -->
+		  <!-- font-size:18px; -->
+		<!-- } -->
+		
+		<!-- .got{ -->
+		   <!-- height:36px; -->
+		   <!-- width:75px; -->
+		    <!-- background-color:#272727; -->
+			<!-- color:white; -->
+		   <!-- margin-left:400px; -->
+		   <!-- margin-top:40px; -->
+		   <!-- font-size:20px; -->
+		   <!-- padding-left:15px; -->
+		   <!-- padding-top:10px; -->
+		   <!-- border-radius:10px; -->
+		   <!-- font-family:arial, sans-sarif; -->
+		<!-- } -->
+		
+		<!-- .skip{ -->
+		    <!-- height:36px; -->
+		    <!-- width:95px; -->
+		    <!-- background-color:#272727; -->
+			<!-- color:white; -->
+		    <!-- margin-left:40px; -->
+		    <!-- margin-top:-180px; -->
+		    <!-- font-size:18px; -->
+			<!-- position:absolute; -->
+			<!-- bottom:6%; -->
+		    <!-- padding-left:15px; -->
+		    <!-- padding-top:5px; -->
+		    <!-- align:left; -->
+   		    <!-- border-radius:10px; -->
+			<!-- border:0px solid grey; -->
+		<!-- } -->
+		
+		
+		
+		
+		.sun{
+    height:120px;
+    width:120px;
+    border-radius:100%;
+    border:1px solid black;
+    margin:00px auto 0px;
+	position:absolute;
+	top:39.9%;
+	left:46.2%;	
+	
+	<!-- position:fixed; -->
+	<!-- top:0.9%; -->
+    <!-- right:6.2%; -->
+    
+  }
+  .d1{
+    height:190px;
+    width:190px;
+    border-radius:100%;
+    border:1px solid black;
+    margin:0px auto 0px;
+	position:absolute;
+	top:34.5%;
+	left:43.5%;
+    display:grid;
+    justify-content:center;
+    align-content:center;
+	animation-name:round;
+    animation-duration:15s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+    transition:transform 5s;
+    transition-duration:15s;
+    transition-timing-function:linear;
+	
+  }
+  @keyframes round{
+  from{
+  
+  transform:rotate(360deg);
+  }
+  to{
+  }
+  }
+    <!-- 0%{ -->
+      <!-- transform:rotate(360deg); -->
+	  <!-- background-color: red; -->
+    <!-- } -->
+	<!-- 25%{ -->
+      <!-- transform:rotate(360deg); -->
+    <!-- } -->
+	<!-- 50%{ -->
+      <!-- transform:rotate(360deg); -->
+    <!-- } -->
+	
+    <!-- 100%{ -->
+      <!-- transform:rotate(360deg); -->
+    <!-- } -->
+  
+  .plant{
+    height:50px;
+    width:50px;
+    border-radius:100%;
+    border:1px solid black;
+	margin:-10px 0px 0px -120px;
+    <!-- position:relative; -->
+    <!-- top:43.9%; -->
+    <!-- right:46.2%; -->
+	
+  }
+    .plant1{
+    height:50px;
+    width:50px;
+    border-radius:100%;
+    border:1px solid black;
+	margin:-100px 0px 0px 232px;
+    <!-- position:relative; -->
+    <!-- top:35%; -->
+    <!-- right:31.6%; -->
+  }
+  .d2{
+    height:279px;
+    width:280px;
+    border-radius:100%;
+    border:1px solid black;
+    position:absolute;
+	top:173px;
+	left:40%;
+	margin:0px 0px 0px 0px;	
+    display:grid;
+    justify-content:center;
+    align-content:center;
+	animation-name:round;
+    animation-duration:15s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+    transition:transform 15s;
+    transition-duration:5s;
+    transition-timing-function:linear;
+  }
+  .d3{
+    height:390px;
+    width:390px;
+    border-radius:100%;
+    border:1px solid black;
+	position:absolute;
+	top:118px;
+	left:35.9%;
+    animation-name:round;
+    animation-duration:15s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+    transition:transform 15s;
+    transition-duration:5s;
+    transition-timing-function:linear;
+  }
+  .plant2{
+    height:50px;
+    width:50px;
+    border-radius:100%;
+    border:1px solid black;
+	margin:75px -90px 0px 0px 
+  }
+    .d4{
+    height:490px;
+    width:490px;
+    border-radius:100%;
+    border:1px solid black;
+    position:absolute;
+	left:32%;
+	top:69px;
+    animation-name:round;
+    animation-duration:15s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+    transition:transform 15s;
+    transition-duration:5s;
+    transition-timing-function:linear;
+  } 
+    
+  .plant3{
+    height:50px;
+    width:50px;
+    border-radius:100%;
+    border:1px solid black;
+	margin:280px 0px 0px -16px ;
+    
+  }
+  
+  .d5{
+    height:590px;
+    width:590px;
+    border-radius:100%;
+    border:1px solid black;
+    margin:20px auto 0px;
+    
+    animation-name:round;
+    animation-duration:15s;
+    animation-timing-function:linear;
+    animation-iteration-count:infinite;
+    transition:transform 5s;
+    transition-duration:15s;
+    transition-timing-function:linear;
+  }
+  .plant4{
+    height:50px;
+    width:50px;
+    border-radius:100%;
+    border:1px solid black;
+    position:relative;
+    top:0%;
+    left:25.6%;
+    
+  }
+		</style>
+	</head>
+	
+	<body>
+		
+		<!-- <nav class="nav"> -->
+			<!-- <div class="logo"> -->
+				<!-- <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXHoovJSyx-TPcFlPCCnU-dfQFCEqvEUM_WudSpUVbkWfqDMOprD0oGyA&s=10" class="img"> -->
+			<!-- </div> -->
+			
+			<!-- <button class="name">Home</button> -->
+			<!-- <button class="nam">Login</button> -->
+			<!-- <button class="nam" popovertarget="note">Note</button> -->
+		<!-- </nav> -->
+		
+		<!-- <section> -->
+			<!-- <div class="box"> -->
+				<!-- <h3 class="h3">Guess the correct Number</h3> -->
+				
+				<!-- <form> -->
+					<!-- <label class="label"><b>Create a Number</b></label> -->
+					
+					<!-- <button class="b1"><b>Generate</b></button> -->
+					
+					<!-- <input type="text" placeholder="Enter your guess" required class="input" autofocus> -->
+				
+					<!-- <button class="b2">Submit</button> -->
+					
+					<!-- <p class="note">Click Generate To start !</p> -->
+				<!-- </form> -->
+			<!-- </div> -->
+			
+			<!-- <div class="po" id="note" popover> -->
+				<!-- <div class="g1"> -->
+	<!-- Guidelines -->
+	<!-- </div> -->
+	
+	<!-- <pre class="g2"> -->
+	
+	<!-- 1. You are having only 5 attempts. -->
+	
+	<!-- 2. The password is between 8 to 20 letters. -->
+	
+	<!-- 3. The password could be alphanumeric. -->
+
+	<!-- 4. If you succeed in the first attempt -->
+	   <!-- the rest of the chances could be  -->
+	   <!-- used next time.  -->
+	<!-- </pre> -->
+	
+	<!-- <div class="got"> -->
+	<!-- Got it! -->
+	<!-- </div> -->
+
+	<!-- <button class="skip" popovertarget="note"> -->
+	<!-- Skip it! -->
+	<!-- </button> -->
+			<!-- </div> -->
+		<!-- </section> -->
+		
+		
+		
+
+    <!-- <script> -->
+
+        <!-- function btn() { -->
+
+            <!-- let paragraph = document.getElementById("paragraph").value; -->
+
+            <!-- if (paragraph < 8 || paragraph > 20) { -->
+                <!-- document.getElementById("print").innerHTML = "Enter length between 8 and 20"; -->
+               
+            <!-- } -->
+
+            <!-- let characters = [ 1,2,3,4,5,6,7,8,9,0]; -->
+
+            <!-- let password = ""; -->
+
+            
+
+        <!-- } -->
+
+    <!-- </script> -->
+
+		<!-- <div class="d5"> -->
+			  <!-- <div class="plant4"></div> -->
+			<!-- <div class="d4"> -->
+				       <!-- <div class="plant3"></div> -->
+				<!-- <div class="d3"> -->
+						  <!-- <div class="plant2"></div> -->
+					<!-- <div class="d2"> -->
+						  <!-- <div class="plant1"></div> -->
+						<!-- <div class="d1"> -->
+							<!-- <div class="plant"></div> -->
+							<!-- <div class="sun"></div> -->
+						<!-- </div> -->
+					<!-- </div> -->
+				<!-- </div> -->
+			<!-- </div> -->
+		<!-- </div> -->
+
+
+	<!-- <div class="plant"></div> -->
+	
+	<!-- <div class="sun"></div> -->
+	<!-- <div class="d1">  -->
+	<!-- <div class="plant"></div> -->
+	<!-- </div> -->
+	<!-- <div class="d2"> -->
+	<!-- <div class="plant1"></div> -->
+	<!-- </div> -->
+	
+	<!-- <div class="d3"> -->
+		<!-- <div class="plant2"></div></div> -->
+		
+		
+		<div class="d5">
+			  <div class="plant4"></div>
+		</div>
+		<div class="d4">
+			<div class="plant3"></div>
+		</div>
+		<div class="d3">
+			<div class="plant2"></div>
+		</div>
+		<div class="d2">
+			<div class="plant1"></div>
+		</div>	
+		<div class="d1">
+			<div class="plant"></div>
+		</div>	
+		<div class="sun"></div>
+
+	</body>
+</html>
